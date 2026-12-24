@@ -39,6 +39,7 @@ I'm a software engineer at **Big Circle**, working across production client prod
 | Project | What it is |
 |---|---|
 | **[LexIntel](https://github.com/Smeet23/Lexintel)** | Legal research with an answer-trust layer — every citation resolves to its source chunk or is removed, with a four-factor confidence score. |
+| **[Meltmark](https://smeetagrawal.is-a.dev/projects/meltmark)** | Checks steel pipe shipments before dispatch: matches the purchase order, packing list and mill certificates, and shows the source page behind each problem it finds. |
 | **[research-rag](https://github.com/Smeet23/research-rag)** | A faithful research assistant over IMF and economics documents, where every number is traceable to the exact cell on the exact page. |
 | **[Grokstack](https://github.com/Smeet23/backend-dojo)** | A scenario-based backend course with an AI tutor, graded explanations and mock interviews. &nbsp;[`live ↗`](https://grokstack.vercel.app) |
 
