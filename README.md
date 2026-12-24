@@ -6,8 +6,9 @@
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Smeet23&label=Profile+views&color=5B8CFF&style=for-the-badge" alt="views" />
-  <a href="https://smeet-agrawal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://smeetagrawal.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sagrawal237/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://smeetagrawal.is-a.dev/resume"><img src="https://img.shields.io/badge/Resume-5B8CFF?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
   <a href="mailto:smeetagrawal23@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -45,6 +46,7 @@ I'm a software engineer at **Big Circle**, working across production client prod
 
 Merged upstream in projects people depend on:
 
+- **[Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7546)** — Excel preview shows the formula in every filled-down cell, not only the first ones &nbsp;`#7546`
 - **IBM Docling / docling-core** — Excel-to-Markdown serializer, PDF ligature-map and nested-LaTeX fixes &nbsp;`#3635` `#587` `#3249` `#3254`
 - **nginx** — log TLS 1.3 record-layer failures at info level, not critical &nbsp;`#1267`
 - **Maxun** — missing i18n translation keys across all locales &nbsp;`#1025`
