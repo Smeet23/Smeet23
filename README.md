@@ -45,12 +45,17 @@ I'm a software engineer at **Big Circle**, working across production client prod
 
 ## 🔀 Open source
 
-Merged upstream in projects people depend on:
+Merged upstream:
 
-- **[Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7546)** — Excel preview shows the formula in every filled-down cell, not only the first ones &nbsp;`#7546`
-- **IBM Docling / docling-core** — Excel-to-Markdown serializer, PDF ligature-map and nested-LaTeX fixes &nbsp;`#3635` `#587` `#3249` `#3254`
-- **nginx** — log TLS 1.3 record-layer failures at info level, not critical &nbsp;`#1267`
-- **Maxun** — missing i18n translation keys across all locales &nbsp;`#1025`
+- **IBM Docling**
+  - Excel sheet names become headings in the Markdown export: [docling #3635](https://github.com/docling-project/docling/pull/3635), [docling-core #587](https://github.com/docling-project/docling-core/pull/587)
+  - Nested LaTeX formatting no longer splits sentences or leaks colour names into the text: [#3249](https://github.com/docling-project/docling/pull/3249)
+  - PDF text handles the Dutch "ĳ" letter and drops a stray font symbol: [#3254](https://github.com/docling-project/docling/pull/3254)
+- **nginx**: bad TLS 1.3 records from clients no longer flood the log as critical errors: [#1267](https://github.com/nginx/nginx/pull/1267)
+- **Dreamshift**: Excel preview shows the formula in every filled-down cell: [#7546](https://github.com/dreamshiftdev/dreamshift/pull/7546)
+- **Maxun**: added a missing Turkish tooltip: [#1025](https://github.com/getmaxun/maxun/pull/1025)
+
+[See all my merged pull requests](https://github.com/search?q=author%3ASmeet23+is%3Apr+is%3Amerged+-user%3ASmeet23&type=pullrequests)
 
 ## 📊 GitHub
 
