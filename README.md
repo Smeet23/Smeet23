@@ -40,6 +40,7 @@ I'm a software engineer at **Big Circle**, working across production client prod
 |---|---|
 | **[LexIntel](https://github.com/Smeet23/Lexintel)** | Legal research with an answer-trust layer — every citation resolves to its source chunk or is removed, with a four-factor confidence score. |
 | **[Meltmark](https://smeetagrawal.is-a.dev/projects/meltmark)** | Checks steel pipe shipments before dispatch: matches the purchase order, packing list and mill certificates, and shows the source page behind each problem it finds. |
+| **[Bulk Action Platform](https://github.com/Smeet23/bulk-action-platform)** | Runs bulk updates over up to a million CRM records in batches, with a log entry for every record, live progress, and recovery when a worker dies or the queue is lost. |
 | **research-rag** (private) | A faithful research assistant over IMF and economics documents, where every number is traceable to the exact cell on the exact page. |
 | **[Grokstack](https://github.com/Smeet23/backend-dojo)** | A scenario-based backend course with an AI tutor, graded explanations and mock interviews. &nbsp;[`live ↗`](https://grokstack.vercel.app) |
 
