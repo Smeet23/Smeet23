@@ -40,7 +40,7 @@ I'm a software engineer at **Big Circle**, working across production client prod
 |---|---|
 | **[LexIntel](https://github.com/Smeet23/Lexintel)** | Legal research with an answer-trust layer — every citation resolves to its source chunk or is removed, with a four-factor confidence score. |
 | **[Meltmark](https://smeetagrawal.is-a.dev/projects/meltmark)** | Checks steel pipe shipments before dispatch: matches the purchase order, packing list and mill certificates, and shows the source page behind each problem it finds. |
-| **[research-rag](https://github.com/Smeet23/research-rag)** | A faithful research assistant over IMF and economics documents, where every number is traceable to the exact cell on the exact page. |
+| **research-rag** (private) | A faithful research assistant over IMF and economics documents, where every number is traceable to the exact cell on the exact page. |
 | **[Grokstack](https://github.com/Smeet23/backend-dojo)** | A scenario-based backend course with an AI tutor, graded explanations and mock interviews. &nbsp;[`live ↗`](https://grokstack.vercel.app) |
 
 ## 🔀 Open source
@@ -61,7 +61,6 @@ Merged upstream:
 
 <div align="center">
 
-<img height="170" alt="stats" src="https://github-readme-stats.vercel.app/api?username=Smeet23&show_icons=true&hide=issues,contribs&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=5B8CFF&icon_color=5B8CFF&text_color=C9D1D9" />
 <img height="170" alt="streak" src="https://streak-stats.demolab.com/?user=Smeet23&hide_border=true&background=0D1117&stroke=1F2937&ring=5B8CFF&fire=5B8CFF&currStreakLabel=5B8CFF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" />
 
 </div>
