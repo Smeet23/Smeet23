@@ -48,6 +48,7 @@ I'm a software engineer at **Big Circle**, working across production client prod
 
 Merged upstream:
 
+- **Modelence**: when a new version can't get the startup lock, it now keeps retrying, so its database migrations and indexes are no longer silently skipped: [#629](https://github.com/modelence/modelence/pull/629)
 - **IBM Docling**
   - Excel sheet names become headings in the Markdown export: [docling #3635](https://github.com/docling-project/docling/pull/3635), [docling-core #587](https://github.com/docling-project/docling-core/pull/587)
   - Nested LaTeX formatting no longer splits sentences or leaks colour names into the text: [#3249](https://github.com/docling-project/docling/pull/3249)
